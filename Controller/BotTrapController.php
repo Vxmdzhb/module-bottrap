@@ -66,8 +66,7 @@ final class BotTrapController extends AbstractController
         // swaps this page for the normal error page BEFORE the controller runs.
         // This guard only fires if that gate is ever bypassed.
         if (!$this->config->enabled()) {
-            http_response_code(404);
-            exit;
+            return $this->notFound();
         }
 
         // Tarpit — clamped to a hard ceiling AND bounded in CONCURRENCY, so a

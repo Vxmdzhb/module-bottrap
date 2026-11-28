@@ -16,13 +16,13 @@
   <input type="hidden" name="_csrf"  value="{{csrf_token}}">
   <table class="table">
     <tr><th>{{lbl_enabled}}</th>
-      <td><input type="checkbox" name="enabled" value="1"{{#f_enabled}} checked{{/f_enabled}} class="input"></td></tr>
+      <td><input type="checkbox" name="enabled" value="1"{{#f_enabled}} checked{{/f_enabled}} class="input" aria-label="{{lbl_enabled}}"></td></tr>
     <tr><th>{{lbl_tarpit}}</th>
-      <td><input type="number" name="tarpit_seconds" value="{{f_tarpit}}" min="0" max="10" class="input"></td></tr>
+      <td><input type="number" name="tarpit_seconds" value="{{f_tarpit}}" min="0" max="10" class="input" aria-label="{{lbl_tarpit}}"></td></tr>
     <tr><th>{{lbl_links}}</th>
-      <td><input type="number" name="links_per_page" value="{{f_links}}" min="1" max="20" class="input"></td></tr>
+      <td><input type="number" name="links_per_page" value="{{f_links}}" min="1" max="20" class="input" aria-label="{{lbl_links}}"></td></tr>
     <tr><th>{{lbl_logging}}</th>
-      <td><input type="checkbox" name="log_hits" value="1"{{#f_logging}} checked{{/f_logging}} class="input"></td></tr>
+      <td><input type="checkbox" name="log_hits" value="1"{{#f_logging}} checked{{/f_logging}} class="input" aria-label="{{lbl_logging}}"></td></tr>
   </table>
   <p><button type="submit" class="input">{{btn_save}}</button></p>
 </form>
@@ -43,11 +43,11 @@
 <table class="table">
   <thead>
   <tr>
-    <th style="text-align:left">{{lbl_time}}</th>
-    <th style="text-align:left">{{lbl_ident}}</th>
-    <th style="text-align:left">{{lbl_path}}</th>
-    <th style="text-align:left">{{lbl_ua}}</th>
-    <th style="text-align:left">{{lbl_referer}}</th>
+    <th class="tl">{{lbl_time}}</th>
+    <th class="tl">{{lbl_ident}}</th>
+    <th class="tl">{{lbl_path}}</th>
+    <th class="tl">{{lbl_ua}}</th>
+    <th class="tl">{{lbl_referer}}</th>
   </tr>
   </thead>
   <tbody>
